@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">CoShell</string>
+    <string name="web_client_id">1024589485523–4kps4i2aj9781nvmuv9il6qtqn1mbq3h.apps.googleusercontent.com</string>
+    //Menu Items
+    <string name="revoke_access_item">Revoke Access</string>
+    <string name="sign_out_item">Sign-out</string>
+    <string name="app_id">1:1024589485523:android:ab002f0f34c52c75d88b26</string>
+    <string name="facebook_app_id">1568922710304525</string>
+    <string name="facebook_client_token">167c786f01ec918b6ddfb39fbff5c9f5</string>
+    <string name="fb_login_protocol_scheme">fb1568922710304525</string>
+</resources>

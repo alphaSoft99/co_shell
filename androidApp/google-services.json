@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1024589485523",
+    "project_id": "coshell-82647",
+    "storage_bucket": "coshell-82647.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024589485523:android:ab002f0f34c52c75d88b26",
+        "android_client_info": {
+          "package_name": "alpha.soft.coshell"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1024589485523-0hvfn4sl745bh3bmg2vfhj9i84934pqu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTP4B0Tb0VbXTNyOOCLK9XhTzlbrL4AxE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1024589485523-0hvfn4sl745bh3bmg2vfhj9i84934pqu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
